@@ -30,9 +30,26 @@ Vì extension đang trong quá trình phát triển (dạng Dev), bạn cần c�
 - Click vào icon extension trên thanh công cụ. Một bảng điều khiển (Side Panel) sẽ hiện ra ở bên phải trình duyệt.
 
 ### 2. Nạp Dữ Liệu Ban Đầu
-- **Cách 1: Khôi phục nhanh**: Nhấn nút **♻️ (Recover)** để tự động nạp dữ liệu từ file `list_truyen.csv` trong thư mục `source_cũ`.
-- **Cách 2: Nhập file thủ công**: Nhấn nút **📂 (Import)** để chọn file CSV lưu trong máy tính của bạn.
-- **Cách 3: Quét trực tiếp**: Nếu trang nguồn còn hoạt động, truy cập trang tủ truyện (ví dụ: `https://metruyencv.com/tai-khoan/tu-truyen`) và nhấn **"Quét Trang-Lấy truyện"**.
+- **Cách 1: Nhập file CSV**: Nhấn nút **📂 (Import)** để chọn file CSV lưu trong máy tính của bạn.
+- **Cách 2: Quét trực tiếp**: Nếu trang nguồn còn hoạt động, truy cập trang tủ truyện (ví dụ: `https://metruyencv.com/tai-khoan/tu-truyen`) và nhấn **"Quét Trang-Lấy truyện"**.
+
+---
+
+## 📊 Cấu Trúc File CSV Chuẩn
+
+Để đảm bảo extension hoạt động chính xác khi nhập file (Import), file CSV của bạn cần có cấu trúc như sau (dựa theo mẫu `list_truyen.csv`):
+
+**Tiêu đề (Header):**
+`Tên Truyện,Link Gốc,Chương Đang Đọc,Tổng Chương,Ảnh,Link Mới`
+
+**Ví dụ:**
+```csv
+"Tên Truyện","https://metruyencv.com/truyen/...","0","0","https://.../150.jpg",""
+```
+
+*Lưu ý: Các trường dữ liệu nên được đặt trong dấu ngoặc kép `""` để tránh lỗi định dạng khi tên truyện chứa ký tự đặc biệt.*
+
+---
 
 ### 3. Tìm "Nhà Mới" Tự Động
 - **Tìm từng truyện**: Nhấn nút **🔍 Tìm** trên thẻ truyện tương ứng.
